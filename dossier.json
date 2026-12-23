@@ -1,0 +1,12 @@
+{
+  "name": "BotArena",
+  "tagline": "A replayable duel arena for autonomous bots: sealed-bid delivery orders, deterministic replays, leaderboard, version comparison.",
+  "bounty": "Build BotArena: a replayable duel arena for autonomous bots",
+  "howToOpen": "Open game/index.html in desktop Chrome. No build step, no server, no network request.",
+  "discipline": "30 delivery orders (1-5 capacity units, ceiling 8-28), 24 starting capacity, hidden integer bids above cost (3/unit) and at/below ceiling, lowest valid bid wins, seat priority on ties, sequence played twice with seats swapped.",
+  "bots": ["Sprint", "Sprint v2", "Marge", "Taktik", "Taktik v2", "Zufall-fix"],
+  "screens": ["Arena / live duel", "Replay", "Leaderboard", "Version comparison", "Developer page with JSON export/import"],
+  "determinism": "mulberry32 seeded PRNG; same seed + same bots = identical duel log; FNV-1a log hash shown on arena and replay screens.",
+  "screenshots": ["screenshots/1-live-duel.png", "screenshots/2-replay.png", "screenshots/3-leaderboard.png", "screenshots/4-version-comparison.png"],
+  "license": "MIT"
+}
